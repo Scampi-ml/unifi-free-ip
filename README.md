@@ -20,6 +20,22 @@ By default, the tool will only return an IP that is:
 python -m pip install -e .
 ```
 
+## Windows quick start (`.bat`)
+
+From PowerShell or Command Prompt in the project directory:
+
+```bat
+start.bat
+```
+
+The window will stay open at the end (it pauses) so you can read any output/errors.
+
+Pass any CLI args through to the tool (example: list networks):
+
+```bat
+start.bat list-networks
+```
+
 ## Configure
 
 ### Get a UniFi Integration API key
