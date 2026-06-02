@@ -11,7 +11,7 @@ By default, the tool will only return an IP that is:
 
 - Not currently used by a known UniFi client (`stat/sta`)
 - Not present in UniFi’s DHCP lease/reservation sources (when available)
-- Not inside the DHCP pool range for that VLAN (unless you pass `--include-dhcp-pool`)
+- Not inside the DHCP pool range (unless you set `UNIFI_INCLUDE_DHCP_POOL=true` or pass `--include-dhcp-pool`)
 - Not the gateway IP
 
 ## Install
